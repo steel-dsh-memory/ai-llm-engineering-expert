@@ -5,6 +5,10 @@ Works with: Doubao, Doubao Work (work-task mode), DeepSeek Harness
 
 A DeepSeek Harness (DSH) skill for end-to-end AI / LLM engineering work: training, fine-tuning, alignment, quantization, serving, RAG, demos, and website deployment.
 
+## Disclaimer
+
+This project is an unofficial third-party extension. It is not affiliated with, sponsored, certified, or endorsed by ByteDance, Doubao, or Doubao Work. The names "Doubao", "Doubao Work", and related marks are the property of their respective owners. This project describes technical compatibility only, subject to compliance with applicable service terms and laws.
+
 ## Compatibility
 
 - DeepSeek Harness (DSH): install this directory as a native skill (see Installation).
@@ -70,6 +74,8 @@ Third-party tools, trademarks and documents referenced by this skill are not inc
 ## 中文补充
 
 兼容平台：豆包（Doubao）、豆包工作（Doubao Work）的工作任务模式、DeepSeek Harness（DSH）。DSH 按原生技能安装；豆包与豆包工作的工作任务模式先解压，再以技能文件夹导入（SKILL.md + scripts/ + references/）。
+
+免责声明：本项目是第三方非官方扩展，与字节跳动、豆包或豆包工作不存在隶属、赞助、认证或背书关系；“豆包”“豆包工作” 及相关标识归各自权利人所有。本项目仅在遵守相关服务协议和适用法律的前提下，说明技术兼容性。
 
 DSH 技能 `ai-llm-engineering-expert`，覆盖 AI 大模型从训练 / 微调 / 对齐、量化、推理部署、RAG、演示应用到网站上线与运维的全链路，并强制走「确认需求 → 方案对比 → 分步执行 → 验证 → 风险与回滚」流程。
 
